@@ -1,14 +1,22 @@
 # Right to Protest Ireland
 
-**Know your rights. Know the law.**
+**Independent legal information. Understand the law.**
 
-An independent, free public-information website about peaceful protest, freedom of expression and public assembly in the **Republic of Ireland**.
+An independent, free public-information website about the law relating to peaceful assembly, freedom of expression and public order in the **Republic of Ireland**.
 
 - Public website: https://cicangeorgealin.github.io/right-to-protest-ireland/
 - Repository: https://github.com/CicanGeorgeAlin/right-to-protest-ireland
 - Publisher: CICAN GEORGE ALIN
 - Hosting: GitHub Pages (free static hosting)
 - Initial research snapshot: 9 December 2026
+
+## Purpose and neutrality
+
+This is an informational resource only. It does not encourage, invite, organise, promote or oppose any protest, demonstration, march, political cause or public gathering. It does not ask anyone to attend or participate. Whether to take part in any public gathering is a personal decision made independently and freely.
+
+The site is non-partisan and does not endorse any political party, movement, campaign, cause or viewpoint. It aims to explain relevant law accurately and in accessible language, including legal restrictions and the rights of other members of the public.
+
+The content must not discriminate against or unfairly exclude people on grounds such as nationality, citizenship, ethnicity, religion, political opinion, sex, disability or immigration status. Legal differences that genuinely arise from legislation must be explained accurately and without stereotyping.
 
 ## Audience and scope
 
@@ -18,7 +26,7 @@ It covers the Republic of Ireland only. It is not a guide to Northern Ireland, w
 
 ## Legal accuracy policy
 
-This site does not promise that any protest or police interaction is “100% legal”. That would be impossible: legality depends on facts, current legislation, commencement orders, binding case law, the exact land status and the conduct of each person. The site provides general legal information, not legal advice, and does not create a solicitor-client relationship.
+This site does not promise that any activity or police interaction is “100% legal”. That would be impossible: legality depends on facts, current legislation, commencement orders, binding case law, the exact land status and the conduct of each person. The site provides general legal information, not legal advice, and does not create a solicitor-client relationship.
 
 Editorial rules:
 
@@ -32,6 +40,8 @@ Editorial rules:
 8. Check commencement orders and amendments; an enacted provision is not necessarily in force.
 9. Correct errors transparently and date every substantive legal review.
 10. Obtain review by a practising Irish solicitor before calling the site authoritative or relying on it in litigation.
+11. Do not include calls to action, recruitment language, event promotion, political persuasion or instructions intended to mobilise attendance.
+12. Present legal obligations, restrictions, safety considerations and the rights of other people alongside any explanation of protected rights.
 
 ## Initial legal source snapshot
 
