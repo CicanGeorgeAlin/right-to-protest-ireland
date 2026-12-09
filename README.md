@@ -53,6 +53,7 @@ Editorial rules:
 - Road Traffic Act 1961, section 98; revised text updated to 1 November 2026.
 - Health (Termination of Pregnancy) (Safe Access Zones) Act 2024.
 - Official Garda statement on protests dated 8 April 2026.
+- Strategic Lawsuits Against Public Participation Act 2026 (No. 42 of 2026), signed 8 December 2026; commencement by ministerial order. See [sources.html](sources.html) for the official signature announcement and commencement caveat.
 
 See [sources.html](sources.html) and [LEGAL-REVIEW-POLICY.md](LEGAL-REVIEW-POLICY.md).
 
