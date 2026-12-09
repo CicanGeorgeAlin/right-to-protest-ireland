@@ -36,6 +36,7 @@ For any specific protest or legal dispute, check:
 4. **Traffic and passage:** Public Order Act 1994, section 9 and Road Traffic Act 1961, section 98 have distinct elements. The existence of a protest does not itself answer whether obstruction is lawful.
 5. **Safe access zones:** Health (Termination of Pregnancy) (Safe Access Zones) Act 2024 applies to defined premises and prohibited conduct. Do not describe it as a general ban on protest.
 6. **Nationality and immigration:** ECHR rights use “everyone”; constitutional wording and immigration consequences require separate analysis. Do not give individual immigration advice.
+7. **Strategic Lawsuits Against Public Participation Act 2026:** signed on 8 December 2026. Its commencement is by ministerial order. Verify the commencement status before describing any remedy as available. Do not imply blanket immunity from civil or defamation claims; statutory definitions, scope, exclusions and court tests must be stated accurately.
 
 ## Corrections
 
