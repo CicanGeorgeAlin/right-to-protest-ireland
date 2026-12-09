@@ -34,6 +34,8 @@ body{background:radial-gradient(ellipse at 10% 0%,#1b3030 0,transparent 28%),var
 @media(max-width:850px){.hero-layout{grid-template-columns:1fr;gap:28px}.hero-art{justify-self:center;max-width:520px}.navlinks{overflow-x:auto;flex-wrap:nowrap;max-width:100%;padding-bottom:5px}}
 @media(max-width:560px){.hero{padding:43px 0 32px}.hero h1{font-size:clamp(2.5rem,12vw,4rem)}.hero-art{padding:7px;border-radius:22px}.search-row button{padding:0 12px}.section{padding:48px 0}.card{padding:20px}}
 @media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+
+.topic-accordion{padding:18px 20px}.topic-accordion>details>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:1.08rem;font-weight:850;color:#fff}.topic-accordion>details>summary::-webkit-details-marker{display:none}.topic-accordion>details>summary:after{content:"＋";flex:0 0 auto;color:var(--accent);font-size:1.25rem}.topic-accordion>details[open]>summary:after{content:"−"}.topic-accordion>details>summary:focus-visible{outline:2px solid var(--accent);outline-offset:5px;border-radius:5px}.topic-content{padding-top:12px}.topic-accordion .tag{margin-bottom:9px}
 </style>
 </head>
 <body>
@@ -237,4 +239,15 @@ body{background:radial-gradient(ellipse at 10% 0%,#1b3030 0,transparent 28%),var
 </div></section>
 </main>
 <footer class="footer"><div class="wrap"><strong>RIGHT TO PROTEST IRELAND</strong><p>Independent, non-partisan civic legal information. Published by CICAN GEORGE ALIN. This publication does not advocate for or against protest activity.</p><p>Republic of Ireland only. This website is not a government service, law firm or legal advice service. No solicitor-client relationship is created.</p><p>Last research review: 9 December 2026 · <a href="README.md">Project and editorial policy</a> · <a href="sources.html">Source register</a></p><a class="topbtn" href="#home">Back to top ↑</a></div></footer>
-<script>(function(){const input=document.getElementById('guide-search'),clear=document.getElementById('clear-search'),status=document.getElementById('search-status');if(!input||!clear||!status)return;const cards=Array.from(document.querySelectorAll('main .card'));const norm=value=>value.toLowerCase();function apply(){const q=norm(input.value.trim());let count=0;cards.forEach(card=>{const show=!q||norm(card.innerText).includes(q);card.hidden=!show;if(show)count++;});status.textContent=q?count+' matching topic cards. Clear the search to see everything.':'Search across '+cards.length+' legal topic cards.';}input.addEventListener('input',apply);clear.addEventListener('click',()=>{input.value='';apply();input.focus();});input.addEventListener('keydown',e=>{if(e.key==='Escape'){input.value='';apply();}});apply();})();</script></body></html>
+<script>(function(){const input=document.getElementById('guide-search'),clear=document.getElementById('clear-search'),status=document.getElementById('search-status');if(!input||!clear||!status)return;const cards=Array.from(document.querySelectorAll('main .card'));const norm=value=>value.toLowerCase();function apply(){const q=norm(input.value.trim());let count=0;cards.forEach(card=>{const show=!q||norm(card.textContent).includes(q);card.hidden=!show;if(show)count++;});status.textContent=q?count+' matching topic cards. Clear the search to see everything.':'Search across '+cards.length+' legal topic cards.';}input.addEventListener('input',apply);clear.addEventListener('click',()=>{input.value='';apply();input.focus();});input.addEventListener('keydown',e=>{if(e.key==='Escape'){input.value='';apply();}});apply();})();</script><script>
+(function(){
+document.querySelectorAll('article.card').forEach(card=>{
+const heading=card.querySelector(':scope > h3');if(!heading||card.querySelector(':scope > details'))return;
+const details=document.createElement('details');details.className='topic-accordion';
+const summary=document.createElement('summary');summary.textContent=heading.textContent.trim();
+const content=document.createElement('div');content.className='topic-content';
+let node=heading.nextSibling;while(node){const next=node.nextSibling;content.appendChild(node);node=next;}
+heading.replaceWith(details);details.append(summary,content);
+});
+})();
+</script></body></html>
