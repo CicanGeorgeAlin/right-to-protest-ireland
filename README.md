@@ -127,3 +127,8 @@ The [Rights and Case Law Audit — Batch 02](claim-audit-02.html) compares 13 se
 ## Claim-level Legal Audit — Batch 03
 
 The [Garda Powers, Procedure & Remedies Audit — Batch 03](claim-audit-03.html) compares 15 selected claims about arrest without warrant, detention after arrest, statutory search powers, solicitor access, commencement of section 5A of the Criminal Justice Act 1984, Fiosrú complaints, Article 40.4, judicial review and civil remedies. It reuses the existing evidence records rather than duplicating them and records qualifications where statutory thresholds, commencement or procedural time limits matter. This is a focused editorial audit, not a complete site audit, legal advice or solicitor certification.
+
+
+## Claim-level Legal Audit — Batch 04
+
+The [Public Order, Directions & Assembly Audit — Batch 04](claim-audit-04.html) compares 14 selected claims about Criminal Justice (Public Order) Act 1994 sections 8, 8C, 9, 13, 19A–19E, 21–22, 23A and 24, and Offences Against the State Act 1939 section 28. It distinguishes statutory direction thresholds, offences, arrest and identity powers, event-specific searches, land-occupation conditions, public-road exclusions and the Oireachtas-vicinity trigger. The existing Public Order Act and Oireachtas evidence records were expanded rather than duplicated. This is a focused editorial audit, not a complete site audit, legal advice or solicitor certification.
