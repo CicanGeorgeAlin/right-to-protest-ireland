@@ -97,3 +97,8 @@ The [Legal Change Impact Auditor](impact-auditor.html) is an interactive manual 
 ## Source Provenance & Evidence Dashboard
 
 The [Source Provenance & Evidence Dashboard](evidence-dashboard.html) provides a curated, searchable traceability register for selected important legal propositions. Each record identifies its source type, exact provision or case, source date, manual review snapshot and limitations. The initial edition is deliberately scoped: it does not claim that every statement on every page has been audited, and it is not a live feed, automated legal fact-checker or solicitor certification.
+
+
+## Legal Claim Coverage Auditor
+
+The [Legal Claim Coverage Auditor](coverage-auditor.html) is a manual section-level check of direct links from the full legal guide to the curated Evidence Dashboard. It identifies sections without a dashboard trail and prioritises further editorial review. A linked section is not proof that every claim is verified; the tool does not parse claims, validate law or certify legal accuracy.
