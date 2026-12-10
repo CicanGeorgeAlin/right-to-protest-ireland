@@ -92,3 +92,8 @@ A dated research register of selected legislation, commencement orders and legal
 ## Legal Change Impact Auditor
 
 The [Legal Change Impact Auditor](impact-auditor.html) is an interactive manual editorial review matrix. It maps common legal developments to affected site pages and review checks. It does not automatically monitor law or certify legal accuracy; editors must verify primary sources, commencement and each affected page.
+
+
+## Source Provenance & Evidence Dashboard
+
+The [Source Provenance & Evidence Dashboard](evidence-dashboard.html) provides a curated, searchable traceability register for selected important legal propositions. Each record identifies its source type, exact provision or case, source date, manual review snapshot and limitations. The initial edition is deliberately scoped: it does not claim that every statement on every page has been audited, and it is not a live feed, automated legal fact-checker or solicitor certification.
