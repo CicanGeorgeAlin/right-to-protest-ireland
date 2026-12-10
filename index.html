@@ -2,7 +2,8 @@
 <html lang="en-IE">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080e18">\n<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
 <meta property="og:locale" content="en_IE">
 <meta property="og:site_name" content="Right to Protest Ireland">
 <meta property="og:title" content="Right to Protest Ireland — Know Your Rights. Know the Law.">
@@ -78,6 +79,74 @@ footer{padding:30px 0 42px;color:#9eafbf;font-size:.86rem}footer strong{color:#f
 .crew-disclaimer{margin:12px 0 0;color:#9eb0bd;font-size:.74rem}
 @media(max-width:850px){.crew-experience{grid-template-columns:1fr}.crew-selector{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.crew-topic{grid-template-columns:30px 1fr;padding:9px}.crew-topic>span{font-size:1.25rem}.crew-topic b{font-size:.8rem}.crew-topic small{font-size:.67rem}.crew-stage{padding:12px}.crew-line{grid-template-columns:43px minmax(0,1fr);gap:8px}.character-portrait{width:42px;height:42px}.crew-speech{padding:10px}.crew-speech p{font-size:.84rem}}
+
+/* Clean white-first visual system: overview first, detail on demand */
+:root{color-scheme:light;--bg:#fff;--panel:#f5f7f8;--panel2:#edf1f3;--line:#d8e0e5;--text:#14212b;--muted:#52616c;--lime:#a8e600;--cyan:#087e91;--max:1180px}
+html{scroll-padding-top:82px}
+body{background:#fff;color:#14212b}
+a{color:#087e91}a:hover{color:#064b57}
+header{background:#ffffffed;border-bottom:1px solid #dfe5e9;box-shadow:0 4px 18px #172b3a0b}
+.brand{color:#14212b}.brand svg path:last-child{stroke:#14212b}
+.navlinks a{color:#263b49}
+.hero{background:linear-gradient(135deg,#fff 0%,#f4f8fa 62%,#eff8d9 100%);border-bottom:1px solid #e0e7eb}
+.eyebrow,.quiz-kicker,.crew-kicker{color:#587d00}
+h1{color:#14212b}
+h1 span{color:#86b900}
+.lead{color:#40515d}
+.sub{color:#5a6872}
+.pill{background:#fff;border-color:#d4dfe5;color:#263b49}
+.notice{background:#f7f9ed;border:1px solid #dbe8a9;color:#33420d}
+.notice strong{color:#26350a}
+.section{border-bottom:1px solid #e8edef}
+.section h2{color:#14212b}
+.tile{background:#f6f8f9;border-color:#dce4e8;color:#14212b;box-shadow:0 5px 18px #172b3a08}
+.tile:hover{border-color:#9acb12;box-shadow:0 12px 26px #172b3a12}
+.tile small{color:#596873}
+.qbtn,.lab-choice,.crew-topic,.quiz-option{background:#f5f7f8;border-color:#d7e0e5;color:#182a35}
+.qbtn[aria-pressed=true],.lab-choice[aria-pressed=true],.crew-topic[aria-pressed=true],.quiz-option[aria-pressed=true]{background:#f0f8d8;border-color:#94bd18;box-shadow:inset 3px 0 #91b900}
+.answer,.quiz-panel,.lab-conversation,.crew-stage{background:#f7f9fa;border-color:#d9e2e7;box-shadow:0 12px 34px #152b3a0c;color:#14212b}
+.answer p,.quiz-top span:last-child,.quiz-score{color:#53636e}
+.step{background:#f6f8f9;border-color:#dce4e8}
+.step p{color:#52616c}
+.more{background:#f4f7f8;border-color:#d9e2e7}
+.more p{color:#53636e}
+.button{background:#a8e600;color:#17220a;box-shadow:0 3px 0 #7da900}
+.button:hover{color:#17220a;filter:brightness(.97)}
+.crew-stage-head{border-color:#dbe3e7}
+.crew-stage-head h3{color:#172a35}
+.crew-live{color:#087e91}
+.crew-speech{background:#fff;border-color:#dce4e8}
+.crew-speech p{color:#30414c}
+.cican-speech{background:#fff7f2;border-color:#f0d7c8}.cican-speech b{color:#9a4f2b}
+.rights-speech{background:#f4f9e9;border-color:#d8e7b8}.rights-speech b{color:#547700}
+.duties-speech{background:#fff9e9;border-color:#eadbb5}.duties-speech b{color:#856000}
+.garda-speech{background:#eff8fa;border-color:#cce2e7}.garda-speech b{color:#087e91}
+.crew-law{background:#eef3f6;border-color:#d3dfe5}
+.crew-law p{color:#344853}
+.crew-source-links a,.lab-links a{background:#fff;border-color:#cbd8df;color:#1c4653}
+.lab-choice small{color:#5b6b75}
+.chat-top{border-color:#dbe3e7}.chat-top small{color:#5c6b75}
+.chat-bubble p{color:#30414c}
+.visitor-bubble{background:#eff7fa;border-color:#d2e6ec}
+.founder-bubble{background:#f4f9e9;border-color:#d8e7b8}
+.law-bubble{background:#f3f1fb;border-color:#dfd9f3}
+.quiz-track{background:#e1e8ec}
+.quiz-option:disabled{opacity:.9}
+.quiz-feedback{background:#f1f8e9;border-color:#d1e5b7;color:#314323}
+.quiz-feedback strong{color:#527500}
+footer{color:#64727b;border-top:1px solid #e7ecef}
+footer strong{color:#172a35}
+@media(max-width:560px){
+ .hero{padding:27px 0 24px}
+ .hero-grid{gap:18px}
+ h1{font-size:clamp(2.45rem,12vw,4rem)}
+ .tagline{margin:14px 0}
+ .section{padding:27px 0}
+ .notice{font-size:.88rem}
+ .crew-selector{gap:7px}
+ .crew-topic{min-height:76px}
+}
+
 </style>
 </head>
 <body>
