@@ -64,6 +64,10 @@ The repository includes a GitHub Actions workflow at `.github/workflows/pages.ym
 No paid hosting, server, database or API key is required.
 
 
+## Irish Case Explorer
+
+A searchable, subject-filtered index of selected Irish court judgments on access to legal advice, arrest, Garda conduct and criminal procedure. Each case summary is carefully scoped, distinguishes directly relevant authorities from related procedural context, and links to judgment text or official court materials where available.
+
 ## Irish Law Explorer
 
 A searchable, topic-filtered index of key Irish legislation relevant to peaceful assembly, public order, Garda powers, arrest, custody, access and accountability. Each entry links to an official or revised legal source. This is a navigation aid, not a live legislation database; enacted text, commencement and later amendments must be checked independently.
