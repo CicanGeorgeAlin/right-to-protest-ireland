@@ -24,7 +24,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
 :root{color-scheme:dark;--bg:#080e18;--panel:#111d2c;--panel2:#17283a;--line:#294054;--text:#f7fafc;--muted:#b7c5d3;--lime:#c6ff4d;--cyan:#51e3ed;--max:1180px}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 75% 4%,#193e58 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--cyan);text-underline-offset:3px}a:hover{color:#fff}.wrap{width:min(calc(100% - 34px),var(--max));margin:auto}
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 75% 4%,#193e58 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--cyan);text-underline-offset:3px}a:hover{color:#fff}.wrap{width:min(calc(100% - 34px),var(--max));margin:auto}
 header{position:sticky;top:0;z-index:10;background:#080e18eF;backdrop-filter:blur(16px);border-bottom:1px solid #253b50}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:950;letter-spacing:.08em}.brand svg{width:42px;height:36px}.brand span{color:var(--lime)}.navlinks{display:flex;gap:22px;align-items:center}.navlinks a{color:#d7e4ef;text-decoration:none;font-size:.9rem;font-weight:700}
 .hero{padding:42px 0 34px;overflow:hidden;background:linear-gradient(125deg,#0b1524 0%,#102d40 54%,#121a31 100%);border-bottom:1px solid #25465b}.hero-grid{display:grid;grid-template-columns:1fr 1.08fr;align-items:center;gap:26px}.eyebrow{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;font-weight:900;color:var(--lime)}h1{font-size:clamp(2.6rem,6vw,5.2rem);line-height:.98;letter-spacing:-.06em;margin:15px 0}h1 span{color:var(--lime)}.lead{font-size:clamp(1.02rem,2vw,1.22rem);max-width:570px;color:#dbe8f2}.founder-art{width:100%;max-width:650px;justify-self:end;border:1px solid #456177;border-radius:26px;background:#0b1521;box-shadow:0 24px 80px #0008;overflow:hidden}.founder-art svg{width:100%;height:auto;display:block}.tagline{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0}.pill{border:1px solid #496276;background:#122536;border-radius:99px;padding:6px 12px;color:#e5f0f8;font-size:.78rem;font-weight:750}
 .notice{border:1px solid #6b633e;background:#292719;color:#fff0c8;padding:14px 17px;border-radius:14px;margin:22px 0}.notice strong{color:#fff}
@@ -189,9 +189,9 @@ button:focus-visible,a:focus-visible{box-shadow:0 0 0 3px #c6ff4d66}
 </div>
 <div class="crew-law"><div><span class="crew-kicker">READ THE ACTUAL SOURCE</span><p id="crew-law-note">Public Order Act 1994, section 9 concerns wilful obstruction of free passage in a public place, without lawful authority or reasonable excuse.</p></div><div class="crew-source-links" id="crew-source-links"><a href="https://revisedacts.lawreform.ie/eli/1994/act/2/section/9/revised/en/html" target="_blank" rel="noopener">Public Order Act 1994 · section 9 ↗</a><a href="https://revisedacts.lawreform.ie/eli/1961/act/24/section/98/revised/en/html" target="_blank" rel="noopener">Road Traffic Act 1961 · section 98 ↗</a></div></div>
 <p class="crew-disclaimer">The characters are fictional educational guides, not legal professionals or representatives of An Garda Síochána. This is general information, not advice about a particular situation.</p>
-</div></div></section>\n<section class="section" id="quick-quiz"><div class="wrap"><h2>Quick rights check</h2><p class="sub">Three short questions. Learn the principle behind each answer — this is a learning tool, not legal advice.</p>
+</div></div></section>\n<section class="section" id="quick-quiz"><div class="wrap"><h2>Quick rights check</h2><p class="sub">Eight short questions. Learn the principle behind each answer — this is a learning tool, not legal advice.</p>
 <div class="quiz-panel" id="quiz-panel">
-<div class="quiz-top"><span class="quiz-kicker">CICAN KNOWLEDGE CHECK</span><span id="quiz-progress">QUESTION 1 OF 3</span></div>
+<div class="quiz-top"><span class="quiz-kicker">CICAN KNOWLEDGE CHECK</span><span id="quiz-progress">QUESTION 1 OF 8</span></div>
 <div class="quiz-track"><span id="quiz-progress-bar"></span></div>
 <h3 id="quiz-question">Which statement best describes the right to peaceful assembly in Ireland?</h3>
 <div id="quiz-options" class="quiz-options">
@@ -200,7 +200,7 @@ button:focus-visible,a:focus-visible{box-shadow:0 0 0 3px #c6ff4d66}
 <button class="quiz-option" type="button" data-option="2">Only Irish citizens can rely on any protection for peaceful assembly.</button>
 </div>
 <div class="quiz-feedback" id="quiz-feedback" aria-live="polite" hidden></div>
-<div class="quiz-actions"><span id="quiz-score" class="quiz-score">Score: 0 / 3</span><button class="button" id="quiz-submit" type="button" disabled>Check answer</button><button class="button" id="quiz-next" type="button" hidden>Next question →</button></div>
+<div class="quiz-actions"><span id="quiz-score" class="quiz-score">Score: 0 / 8</span><button class="button" id="quiz-submit" type="button" disabled>Check answer</button><button class="button" id="quiz-next" type="button" hidden>Next question →</button></div>
 </div></div></section>\n<section class="section" id="guided-journey"><div class="wrap">
 <div class="eyebrow">A simple learning path</div><h2>Understand the legal picture — step by step</h2>
 <p class="sub">The legal questions can change before, during and after a public gathering. Select a stage to see the key things to understand and the relevant official material.</p>
