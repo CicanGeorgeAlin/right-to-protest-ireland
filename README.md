@@ -117,3 +117,8 @@ The Practical section is now linked to four additional evidence records covering
 ## Claim-level Legal Audit — Batch 01
 
 The [Claim-level Legal Audit](claim-audit.html) records a first comparison of 13 selected claims about public-order offences, Garda directions, land occupation, event controls, Oireachtas vicinity, Safe Access Zones and traffic obstruction against statutory text and official sources. The batch explicitly records scope limits and commencement details. It is not a complete site audit, legal advice or solicitor certification.
+
+
+## Claim-level Legal Audit — Batch 02
+
+The [Rights and Case Law Audit — Batch 02](claim-audit-02.html) compares 13 selected claims about Article 40.6.1, ECHR Articles 10 and 11, the ECHR Act 2003, EU Charter scope, peacefulness, positive obligations, proportionality and leading Irish / European judgments. Six dedicated Evidence Dashboard records were added for the ECtHR Registry Guide on Article 11 and the Bennett, Oya Ataman, Kudrevičius, Tsaava and Rădulescu Dobrogea and Ciurea decisions. The guide's case-law evidence trail now links to the judgments actually discussed in that section; Gormley, Doyle and Reid remain in the separate criminal-procedure context. This is not a complete site audit, legal advice or solicitor certification.
