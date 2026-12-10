@@ -102,3 +102,8 @@ The [Source Provenance & Evidence Dashboard](evidence-dashboard.html) provides a
 ## Legal Claim Coverage Auditor
 
 The [Legal Claim Coverage Auditor](coverage-auditor.html) is a manual section-level check of direct links from the full legal guide to the curated Evidence Dashboard. It identifies sections without a dashboard trail and prioritises further editorial review. A linked section is not proof that every claim is verified; the tool does not parse claims, validate law or certify legal accuracy.
+
+
+## Accountability & Remedies Evidence Pack
+
+The [Accountability & Remedies evidence records](evidence-dashboard.html#ev-fiosru) add direct traceability for Fiosrú and the statutory complaints framework, constitutional Article 40.4 detention inquiries, judicial review under Order 84, and civil-claim pathways. Each record distinguishes the source from editorial explanation and flags procedural limits. The coverage auditor now counts the guide's accountability section as linked; this is section-level traceability, not claim-by-claim verification.
