@@ -132,3 +132,8 @@ The [Garda Powers, Procedure & Remedies Audit — Batch 03](claim-audit-03.html)
 ## Claim-level Legal Audit — Batch 04
 
 The [Public Order, Directions & Assembly Audit — Batch 04](claim-audit-04.html) compares 15 selected claims about Criminal Justice (Public Order) Act 1994 sections 8, 8C, 9, 13, 19A–19E, 21–22, 23A and 24, and Offences Against the State Act 1939 section 28. It distinguishes statutory direction thresholds, offences, arrest and identity powers, event-specific searches, land-occupation conditions, public-road exclusions and the Oireachtas-vicinity trigger. The existing Public Order Act and Oireachtas evidence records were expanded rather than duplicated. This is a focused editorial audit, not a complete site audit, legal advice or solicitor certification.
+
+
+## Claim-level Legal Audit — Batch 05
+
+The [Constitutional Rights, Human Rights & Safeguards Audit — Batch 05](claim-audit-05.html) compares 18 selected claims concerning the wording and scope of Article 40.6.1 and ECHR Article 11, the autonomous Convention concept of assembly, peacefulness and individual conduct, the three-part restriction test, positive obligations, communication with organisers, counter-demonstrations, dispersal, use of force and sanctions. Three additional ECtHR evidence records were added for Frumkin v Russia, Bodson and Others v Belgium, and Navalnyy v Russia [GC]. The guide's case-law section now includes Frumkin and Bodson as complementary examples. This is a focused editorial audit, not a complete site audit, legal advice or solicitor certification.
