@@ -13,10 +13,29 @@
 @media(max-width:800px){.layout{grid-template-columns:1fr}.picker{position:static}.choices{grid-template-columns:1fr 1fr}.cols{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column;padding:14px 0;gap:8px}.navlinks{overflow-x:auto;flex-wrap:nowrap;max-width:100%;padding-bottom:4px}.hero{padding:48px 0 34px}.mobile-hint{display:block}}
 @media(max-width:480px){.choices{grid-template-columns:1fr}.wrap{width:min(calc(100% - 28px),var(--max))}.section{padding:28px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Consistent compact navigation across every page and screen size. */
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;min-width:0;position:relative}
+.nav-menu{position:relative;flex:0 0 auto}
+.nav-menu>summary{list-style:none;display:flex;align-items:center;gap:12px;min-height:42px;padding:9px 15px;border:1px solid #456177;border-radius:999px;background:#122536;color:#f7fafc;font-size:.88rem;font-weight:850;cursor:pointer;user-select:none}
+.nav-menu>summary::-webkit-details-marker{display:none}
+.nav-menu>summary span{color:var(--accent,var(--lime,#c6ff4d));font-size:1.15rem;line-height:1}
+.nav-menu[open]>summary{border-color:var(--accent,var(--lime,#c6ff4d));background:#203326}
+.nav-menu .navlinks{position:absolute;right:0;top:calc(100% + 12px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;width:min(680px,calc(100vw - 36px));max-height:min(72vh,620px);overflow:auto;padding:10px;border:1px solid #456177;border-radius:18px;background:#0d1928;box-shadow:0 24px 70px #000b;z-index:30}
+.nav-menu .navlinks a{display:block;min-width:0;padding:11px 12px;border-radius:10px;color:#e4edf5;font-size:.88rem;line-height:1.35;text-decoration:none}
+.nav-menu .navlinks a:hover,.nav-menu .navlinks a:focus-visible{background:#203326;color:#fff}
+@media(max-width:560px){
+ .nav{flex-direction:row;align-items:center;min-height:62px;gap:10px}
+ .brand{min-width:0}
+ .nav-menu>summary{font-size:.78rem;padding:8px 12px;min-height:40px}
+ .nav-menu .navlinks{grid-template-columns:1fr;right:0;width:min(390px,calc(100vw - 28px));max-height:70vh}
+}
+@media(max-width:360px){.nav-menu>summary{gap:7px;padding:7px 10px}}
+
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap nav"><a class="brand" href="./">RIGHT TO PROTEST <span>IRELAND</span></a><nav class="navlinks" aria-label="Main navigation"><a href="./">Home</a><a href="guide.html">Full guide</a><a href="law-explorer.html">Law Explorer</a><a href="case-explorer.html">Case Explorer</a><a href="glossary.html">Glossary</a><a href="sources.html">Sources</a><a href="updates.html">Legal Updates</a><a href="impact-auditor.html">Impact Auditor ↗</a><a href="evidence-dashboard.html">Evidence Dashboard ↗</a><a href="coverage-auditor.html">Coverage Auditor ↗</a></nav></div></header>
+<header class="top"><div class="wrap nav"><a class="brand" href="./">RIGHT TO PROTEST <span>IRELAND</span></a><details class="nav-menu"><summary aria-label="Open site navigation">Explore site <span aria-hidden="true">⌄</span></summary><nav class="navlinks" aria-label="Main navigation"><a href="./">Home</a><a href="guide.html">Full guide</a><a href="law-explorer.html">Law Explorer</a><a href="case-explorer.html">Case Explorer</a><a href="glossary.html">Glossary</a><a href="sources.html">Sources</a><a href="updates.html">Legal Updates</a><a href="impact-auditor.html">Impact Auditor ↗</a><a href="evidence-dashboard.html">Evidence Dashboard ↗</a><a href="coverage-auditor.html">Coverage Auditor ↗</a></nav></details></div></header>
 <main>
 <section class="hero"><div class="wrap"><div class="eyebrow">Interactive learning tool · Republic of Ireland</div><h1>RIGHTS & <span>RESPONSIBILITIES.</span></h1><p class="lead">Choose a situation to explore the relevant legal principles, limits, responsibilities and official sources. This is a neutral learning aid — not a prediction of what Gardaí or a court will decide in an individual case.</p></div></section>
 <section class="section"><div class="wrap"><div class="layout">
