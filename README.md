@@ -75,3 +75,8 @@ A searchable, topic-filtered index of key Irish legislation relevant to peaceful
 ## Interactive legal glossary
 
 The site includes a searchable, alphabetically filterable plain-English glossary at [glossary.html](glossary.html). It explains selected terms used in the guide and links to primary or official sources where available. Glossary entries are explanatory aids, not complete legal definitions or legal advice.
+
+
+## Rights & Responsibilities Decision Guide
+
+An interactive, situation-based learning tool covering peaceful gatherings, Garda directions, public passage, recording in public, private property, the Oireachtas vicinity, arrest or detention, and post-incident accountability. Each scenario separates rights, legal limits, responsibilities and practical next steps, with links to official sources. The guide is general information, not legal advice.
