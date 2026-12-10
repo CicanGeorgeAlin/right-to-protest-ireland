@@ -62,3 +62,8 @@ See [sources.html](sources.html) and [LEGAL-REVIEW-POLICY.md](LEGAL-REVIEW-POLIC
 The repository includes a GitHub Actions workflow at `.github/workflows/pages.yml`. In GitHub, set **Settings → Pages → Build and deployment → Source: GitHub Actions** if it is not already selected. The workflow publishes the repository root as a static site after a push to `main`.
 
 No paid hosting, server, database or API key is required.
+
+
+## Interactive legal glossary
+
+The site includes a searchable, alphabetically filterable plain-English glossary at [glossary.html](glossary.html). It explains selected terms used in the guide and links to primary or official sources where available. Glossary entries are explanatory aids, not complete legal definitions or legal advice.
