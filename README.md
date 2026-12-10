@@ -111,7 +111,7 @@ The [Accountability & Remedies evidence records](evidence-dashboard.html#ev-fios
 
 ## Practical Safeguards Evidence Pack
 
-The Practical section is now linked to four additional evidence records covering illustrative statutory search powers, the Criminal Justice Act 1984 section 4 detention threshold, access to a solicitor before questioning, and custody records and treatment. The records explicitly distinguish arrest from detention and flag that section 5A of the 1984 Act is marked not commenced in the revised text reviewed on 10 December 2026. These are section-level evidence links, not claim-by-claim verification or legal advice.
+The Practical section is now linked to four additional evidence records covering illustrative statutory search powers, the Criminal Justice Act 1984 section 4 detention threshold, access to a solicitor before questioning, and custody records and treatment. The records explicitly distinguish arrest from detention and flag that section 5A of the 1984 Act is marked not commenced in the Law Reform Commission revised text updated 2 April 2025; check for any later commencement instrument before relying on that status. These are section-level evidence links, not claim-by-claim verification or legal advice.
 
 
 ## Claim-level Legal Audit — Batch 01
