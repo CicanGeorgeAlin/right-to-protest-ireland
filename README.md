@@ -64,6 +64,10 @@ The repository includes a GitHub Actions workflow at `.github/workflows/pages.ym
 No paid hosting, server, database or API key is required.
 
 
+## Irish Law Explorer
+
+A searchable, topic-filtered index of key Irish legislation relevant to peaceful assembly, public order, Garda powers, arrest, custody, access and accountability. Each entry links to an official or revised legal source. This is a navigation aid, not a live legislation database; enacted text, commencement and later amendments must be checked independently.
+
 ## Interactive legal glossary
 
 The site includes a searchable, alphabetically filterable plain-English glossary at [glossary.html](glossary.html). It explains selected terms used in the guide and links to primary or official sources where available. Glossary entries are explanatory aids, not complete legal definitions or legal advice.
