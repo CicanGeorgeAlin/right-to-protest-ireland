@@ -80,3 +80,8 @@ The site includes a searchable, alphabetically filterable plain-English glossary
 ## Rights & Responsibilities Decision Guide
 
 An interactive, situation-based learning tool covering peaceful gatherings, Garda directions, public passage, recording in public, private property, the Oireachtas vicinity, arrest or detention, and post-incident accountability. Each scenario separates rights, legal limits, responsibilities and practical next steps, with links to official sources. The guide is general information, not legal advice.
+
+
+## Legal Updates & Commencement Tracker
+
+A dated research register of selected legislation, commencement orders and legal developments relevant to this site. It distinguishes enactment from commencement, records the source date for each status statement, and explicitly identifies gaps in the research snapshot. It is a manually maintained snapshot, not a live legislation feed or legal advice.
