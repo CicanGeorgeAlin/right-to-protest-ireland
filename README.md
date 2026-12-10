@@ -87,3 +87,8 @@ An interactive, situation-based learning tool covering peaceful gatherings, Gard
 See the [Legal Updates & Commencement Tracker](updates.html).
 
 A dated research register of selected legislation, commencement orders and legal developments relevant to this site. It distinguishes enactment from commencement, records the source date for each status statement, and explicitly identifies gaps in the research snapshot. It is a manually maintained snapshot, not a live legislation feed or legal advice.
+
+
+## Legal Change Impact Auditor
+
+The [Legal Change Impact Auditor](impact-auditor.html) is an interactive manual editorial review matrix. It maps common legal developments to affected site pages and review checks. It does not automatically monitor law or certify legal accuracy; editors must verify primary sources, commencement and each affected page.
