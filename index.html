@@ -289,4 +289,11 @@ tabs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.journey)));show('b
 })();
 </script>
 
+
+<script>
+// Close the compact navigation after a selection, including same-page section jumps.
+document.querySelectorAll('.nav-menu').forEach(menu=>{
+  menu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{menu.open=false;}));
+});
+</script>
 </body></html>
