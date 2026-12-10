@@ -122,3 +122,8 @@ The [Claim-level Legal Audit](claim-audit.html) records a first comparison of 13
 ## Claim-level Legal Audit — Batch 02
 
 The [Rights and Case Law Audit — Batch 02](claim-audit-02.html) compares 13 selected claims about Article 40.6.1, ECHR Articles 10 and 11, the ECHR Act 2003, EU Charter scope, peacefulness, positive obligations, proportionality and leading Irish / European judgments. Six dedicated Evidence Dashboard records were added for the ECtHR Registry Guide on Article 11 and the Bennett, Oya Ataman, Kudrevičius, Tsaava and Rădulescu Dobrogea and Ciurea decisions. The guide's case-law evidence trail now links to the judgments actually discussed in that section; Gormley, Doyle and Reid remain in the separate criminal-procedure context. This is not a complete site audit, legal advice or solicitor certification.
+
+
+## Claim-level Legal Audit — Batch 03
+
+The [Garda Powers, Procedure & Remedies Audit — Batch 03](claim-audit-03.html) compares 15 selected claims about arrest without warrant, detention after arrest, statutory search powers, solicitor access, commencement of section 5A of the Criminal Justice Act 1984, Fiosrú complaints, Article 40.4, judicial review and civil remedies. It reuses the existing evidence records rather than duplicating them and records qualifications where statutory thresholds, commencement or procedural time limits matter. This is a focused editorial audit, not a complete site audit, legal advice or solicitor certification.
