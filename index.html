@@ -103,6 +103,26 @@ button:focus-visible,a:focus-visible{box-shadow:0 0 0 3px #c6ff4d66}
 .journey-links a:hover{border-color:var(--lime);color:var(--lime)}
 @media(max-width:600px){.journey{grid-template-columns:1fr}.journey-checks{grid-template-columns:1fr}.journey-panel{padding:17px}}
 
+
+/* Compact, responsive navigation: prevents the full site map overflowing the header. */
+.nav{position:relative;min-width:0}
+.nav-menu{position:relative;flex:0 0 auto}
+.nav-menu>summary{list-style:none;display:flex;align-items:center;gap:12px;min-height:42px;padding:9px 15px;border:1px solid #456177;border-radius:999px;background:#122536;color:#f7fafc;font-size:.88rem;font-weight:850;cursor:pointer;user-select:none}
+.nav-menu>summary::-webkit-details-marker{display:none}
+.nav-menu>summary span{color:var(--lime);font-size:1.15rem;line-height:1}
+.nav-menu[open]>summary{border-color:var(--lime);background:#203326}
+.nav-menu .navlinks{position:absolute;right:0;top:calc(100% + 12px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;width:min(680px,calc(100vw - 36px));max-height:min(72vh,620px);overflow:auto;padding:10px;border:1px solid #456177;border-radius:18px;background:#0d1928;box-shadow:0 24px 70px #000b}
+.nav-menu .navlinks a{display:block;min-width:0;padding:11px 12px;border-radius:10px;color:#e4edf5;font-size:.88rem;line-height:1.35;text-decoration:none}
+.nav-menu .navlinks a:hover,.nav-menu .navlinks a:focus-visible{background:#203326;color:#fff}
+@media(max-width:560px){
+ .nav{min-height:64px;gap:10px}
+ .brand{font-size:.8rem;min-width:0}
+ .brand svg{width:34px;flex:0 0 auto}
+ .nav-menu>summary{font-size:.78rem;padding:8px 12px;min-height:40px}
+ .nav-menu .navlinks{grid-template-columns:1fr;right:0;width:min(390px,calc(100vw - 28px));max-height:70vh}
+}
+@media(max-width:360px){.brand{letter-spacing:.03em}.brand svg{width:29px}.nav-menu>summary{gap:7px;padding:7px 10px}}
+
 </style>
 </head>
 <body>
@@ -110,7 +130,7 @@ button:focus-visible,a:focus-visible{box-shadow:0 0 0 3px #c6ff4d66}
 <a class="brand" href="#top" aria-label="Right to Protest Ireland home">
 <svg viewBox="0 0 64 48" role="img" aria-label="Open book icon"><path d="M4 8Q20 2 32 12Q44 2 60 8V40Q44 34 32 44Q20 34 4 40Z" fill="none" stroke="#c6ff4d" stroke-width="3"/><path d="M32 12V44M10 15Q21 12 27 18M37 18Q45 12 55 15" fill="none" stroke="#fff" stroke-width="2"/></svg>
 <span>CICAN <span>LEGAL GUIDE</span></span></a>
-<nav class="navlinks" aria-label="Main navigation"><a href="#topics">Explore</a><a href="#scenarios">Ask a question</a><a href="guide.html">Full guide ↗</a><a href="glossary.html">Glossary ↗</a><a href="law-explorer.html">Law Explorer ↗</a><a href="case-explorer.html">Case Explorer ↗</a><a href="decision-guide.html">Decision Guide ↗</a><a href="updates.html">Legal Updates ↗</a><a href="impact-auditor.html">Impact Auditor ↗</a><a href="evidence-dashboard.html">Evidence Dashboard ↗</a><a href="coverage-auditor.html">Coverage Auditor ↗</a><a href="claim-audit.html">Claim-level Audit ↗</a><a href="claim-audit-02.html">Rights & Case Law Audit ↗</a><a href="claim-audit-03.html">Garda Powers &amp; Remedies Audit ↗</a><a href="claim-audit-04.html">Public Order &amp; Assembly Audit ↗</a><a href="claim-audit-05.html">Rights &amp; Human Rights Audit ↗</a><a href="evidence-dashboard.html#ev-fiosru">Accountability evidence ↗</a></nav>
+<details class="nav-menu"><summary aria-label="Open site navigation">Explore site <span aria-hidden="true">⌄</span></summary><nav class="navlinks" aria-label="Main navigation"><a href="#topics">Explore topics</a><a href="#scenarios">Ask a question</a><a href="guide.html">Full guide ↗</a><a href="glossary.html">Glossary ↗</a><a href="law-explorer.html">Law Explorer ↗</a><a href="case-explorer.html">Case Explorer ↗</a><a href="decision-guide.html">Decision Guide ↗</a><a href="updates.html">Legal Updates ↗</a><a href="impact-auditor.html">Impact Auditor ↗</a><a href="evidence-dashboard.html">Evidence Dashboard ↗</a><a href="coverage-auditor.html">Coverage Auditor ↗</a><a href="claim-audit.html">Claim-level Audit ↗</a><a href="claim-audit-02.html">Rights & Case Law Audit ↗</a><a href="claim-audit-03.html">Garda Powers &amp; Remedies Audit ↗</a><a href="claim-audit-04.html">Public Order &amp; Assembly Audit ↗</a><a href="claim-audit-05.html">Rights &amp; Human Rights Audit ↗</a><a href="evidence-dashboard.html#ev-fiosru">Accountability evidence ↗</a></nav></details>
 </div></header>
 <main id="top">
 <section class="hero"><div class="wrap hero-grid">
