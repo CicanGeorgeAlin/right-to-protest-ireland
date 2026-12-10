@@ -107,3 +107,8 @@ The [Legal Claim Coverage Auditor](coverage-auditor.html) is a manual section-le
 ## Accountability & Remedies Evidence Pack
 
 The [Accountability & Remedies evidence records](evidence-dashboard.html#ev-fiosru) add direct traceability for Fiosrú and the statutory complaints framework, constitutional Article 40.4 detention inquiries, judicial review under Order 84, and civil-claim pathways. Each record distinguishes the source from editorial explanation and flags procedural limits. The coverage auditor now counts the guide's accountability section as linked; this is section-level traceability, not claim-by-claim verification.
+
+
+## Practical Safeguards Evidence Pack
+
+The Practical section is now linked to four additional evidence records covering illustrative statutory search powers, the Criminal Justice Act 1984 section 4 detention threshold, access to a solicitor before questioning, and custody records and treatment. The records explicitly distinguish arrest from detention and flag that section 5A of the 1984 Act is marked not commenced in the revised text reviewed on 10 December 2026. These are section-level evidence links, not claim-by-claim verification or legal advice.
