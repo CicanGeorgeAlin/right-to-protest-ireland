@@ -85,6 +85,24 @@ footer{padding:30px 0 42px;color:#9eafbf;font-size:.86rem}footer strong{color:#f
 :focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:6px}
 button:focus-visible,a:focus-visible{box-shadow:0 0 0 3px #c6ff4d66}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Guided legal-information journey */
+.journey{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.journey-tab{border:1px solid #38536a;border-radius:14px;padding:14px;background:#111e2e;color:#f4f8fc;text-align:left;font:inherit;cursor:pointer}
+.journey-tab[aria-pressed=true]{border-color:var(--lime);background:#203326;box-shadow:inset 0 -3px var(--lime)}
+.journey-tab b{display:block;color:var(--lime);font-size:.76rem;letter-spacing:.08em}
+.journey-tab span{display:block;font-weight:850;margin-top:3px}
+.journey-panel{border:1px solid #38536a;border-radius:20px;padding:22px;background:linear-gradient(145deg,#17283a,#0d1928)}
+.journey-panel h3{margin:0 0 8px;font-size:1.35rem}
+.journey-panel p{color:#d9e5ee}
+.journey-checks{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:15px 0}
+.journey-check{padding:13px;border:1px solid #38536a;border-radius:13px;background:#102031;color:#e5edf5}
+.journey-check b{display:block;color:var(--cyan);margin-bottom:4px}
+.journey-links{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
+.journey-links a{display:inline-flex;padding:9px 12px;border:1px solid #49667a;border-radius:999px;color:#e5f2fb;font-size:.8rem;font-weight:800;text-decoration:none}
+.journey-links a:hover{border-color:var(--lime);color:var(--lime)}
+@media(max-width:600px){.journey{grid-template-columns:1fr}.journey-checks{grid-template-columns:1fr}.journey-panel{padding:17px}}
+
 </style>
 </head>
 <body>
@@ -151,7 +169,29 @@ button:focus-visible,a:focus-visible{box-shadow:0 0 0 3px #c6ff4d66}
 </div>
 <div class="quiz-feedback" id="quiz-feedback" aria-live="polite" hidden></div>
 <div class="quiz-actions"><span id="quiz-score" class="quiz-score">Score: 0 / 3</span><button class="button" id="quiz-submit" type="button" disabled>Check answer</button><button class="button" id="quiz-next" type="button" hidden>Next question →</button></div>
-</div></div></section>\n<section class="section"><div class="wrap"><h2>Three things to remember</h2><div class="steps">
+</div></div></section>\n<section class="section" id="guided-journey"><div class="wrap">
+<div class="eyebrow">A simple learning path</div><h2>Understand the legal picture — step by step</h2>
+<p class="sub">The legal questions can change before, during and after a public gathering. Select a stage to see the key things to understand and the relevant official material.</p>
+<div class="journey" role="group" aria-label="Choose a stage">
+<button class="journey-tab" type="button" data-journey="before" aria-pressed="true"><b>01 · BEFORE</b><span>Understand the setting</span></button>
+<button class="journey-tab" type="button" data-journey="during" aria-pressed="false"><b>02 · DURING</b><span>Understand the interaction</span></button>
+<button class="journey-tab" type="button" data-journey="after" aria-pressed="false"><b>03 · AFTER</b><span>Understand what follows</span></button>
+</div>
+<div class="journey-panel" aria-live="polite" aria-atomic="true">
+<span class="crew-kicker" id="journey-kicker">STAGE 01 · BEFORE</span>
+<h3 id="journey-title">Start with the place and the law</h3>
+<p id="journey-intro">The legal position is not determined by the label given to a gathering. The precise location, land status, conduct and any applicable statutory conditions matter.</p>
+<div class="journey-checks" id="journey-checks">
+<div class="journey-check"><b>Location</b>Is it a public street, a controlled site, private property or a place with specific statutory rules?</div>
+<div class="journey-check"><b>Legal framework</b>Which constitutional, ECHR and statutory provisions are relevant to the particular place?</div>
+<div class="journey-check"><b>Other people</b>Consider access, safety, services and the rights of people who are not taking part.</div>
+<div class="journey-check"><b>Current sources</b>Check the current legislation, amendments and commencement information.</div>
+</div>
+<div class="journey-links" id="journey-links"><a href="guide.html#places">Locations in the full guide ↗</a><a href="sources.html">Official source register ↗</a></div>
+<p class="crew-disclaimer">This is a neutral learning framework, not a checklist for organising or attending an event and not legal advice. It does not determine whether a particular act is lawful.</p>
+</div>
+</div></section>
+<section class="section"><div class="wrap"><h2>Three things to remember</h2><div class="steps">
 <div class="step"><strong>01 · Know the right</strong><p>Understand which constitutional and human-rights protections may apply.</p></div>
 <div class="step"><strong>02 · Know the rules</strong><p>Location, conduct and specific statutory powers can change the legal position.</p></div>
 <div class="step"><strong>03 · Check the source</strong><p>Read the actual legislation and get independent legal advice about your situation.</p></div>
@@ -203,4 +243,18 @@ feedback.hidden=false;const strong=document.createElement('strong');strong.textC
 next.addEventListener('click',()=>{if(resultShown){current=0;score=0;render();return;}if(current<questions.length-1){current++;render();return;}resultShown=true;q.textContent='You scored '+score+' out of '+questions.length+'.';opts.replaceChildren();feedback.hidden=false;feedback.textContent='Thanks for checking your understanding. A quiz cannot cover every fact or legal exception. Open the full guide and primary sources for more detail.';submit.hidden=true;next.hidden=false;next.textContent='Try again ↻';progress.textContent='COMPLETED';bar.style.width='100%';});
 render();
 })();
-</script></body></html>
+</script>
+<script>
+(function(){
+const data={
+before:{kicker:'STAGE 01 · BEFORE',title:'Start with the place and the law',intro:'The legal position is not determined by the label given to a gathering. The precise location, land status, conduct and any applicable statutory conditions matter.',checks:[['Location','Is it a public street, a controlled site, private property or a place with specific statutory rules?'],['Legal framework','Which constitutional, ECHR and statutory provisions are relevant to the particular place?'],['Other people','Consider access, safety, services and the rights of people who are not taking part.'],['Current sources','Check the current legislation, amendments and commencement information.']],links:[['Locations in the full guide','guide.html#places'],['Official source register','sources.html']]},
+during:{kicker:'STAGE 02 · DURING',title:'Understand the conduct and any legal interaction',intro:'A legal assessment depends on what actually happens. A Garda direction, search, arrest or use of force must be considered under the specific law and its conditions — not assumptions or blanket statements.',checks:[['Specific legal power','What statutory provision or other legal basis is being relied on, and what are its conditions?'],['Conduct and context','What happened, where did it happen, and what facts are relevant to the legal test?'],['Rights and safeguards','Which protections, limits and safeguards apply to the particular interaction?'],['Safety and access','Are the rights, safety and lawful access of other people being respected?']],links:[['Garda powers and safeguards','guide.html#garda'],['Rights and freedoms','guide.html#rights']]},
+after:{kicker:'STAGE 03 · AFTER',title:'Understand the process and available routes',intro:'An interaction does not itself establish guilt or determine the final legal outcome. Different procedures apply to detention, charge, prosecution, complaints and civil claims.',checks:[['Record what is known','Distinguish first-hand facts, documents, dates and independent evidence from assumptions.'],['Understand the process','Check the applicable rules on detention, legal advice, charge and court jurisdiction.'],['Independent advice','A solicitor can assess the facts, deadlines, risks and appropriate legal options.'],['Accountability routes','Different concerns may involve different complaint, oversight or court procedures.']],links:[['Arrest, detention and court process','guide.html#criminal-process'],['Complaints and accountability','guide.html#accountability']]}
+};
+const tabs=[...document.querySelectorAll('.journey-tab')],k=document.getElementById('journey-kicker'),t=document.getElementById('journey-title'),intro=document.getElementById('journey-intro'),checks=document.getElementById('journey-checks'),links=document.getElementById('journey-links');
+function show(key){const d=data[key];if(!d)return;tabs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.journey===key)));k.textContent=d.kicker;t.textContent=d.title;intro.textContent=d.intro;checks.replaceChildren();d.checks.forEach(([head,body])=>{const card=document.createElement('div');card.className='journey-check';const strong=document.createElement('b');strong.textContent=head;card.append(strong,document.createTextNode(body));checks.append(card);});links.replaceChildren();d.links.forEach(([label,url])=>{const a=document.createElement('a');a.href=url;a.textContent=label+' ↗';links.append(a);});}
+tabs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.journey)));show('before');
+})();
+</script>
+
+</body></html>
